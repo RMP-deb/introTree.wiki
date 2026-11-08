@@ -1,0 +1,7 @@
+- [Home](Home)
+- [Getting started](Getting-started)
+- [The science](The-science)
+- [Reading the output](Reading-the-output)
+- [Two ways to use it](Two-ways-to-use-it)
+- [How the code works](How-the-code-works)
+- [Limits](Limits)
